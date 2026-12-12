@@ -55,3 +55,10 @@ streamlit run app.py
 - Validate sample trades manually against chart/tick data.
 - Compare results with and without costs.
 - Reserve the final 20-30% of dates as out-of-sample data; do not tune parameters on the full year.
+
+
+## Dashboard CSV upload
+The Streamlit dashboard now has four CSV upload controls and downloadable CSV templates.
+Uploaded data is read in the active Streamlit session; it is not written to GitHub or persisted
+as a permanent server-side file. The four required files and exact column names are documented
+in `data/README_DATA.md`.
